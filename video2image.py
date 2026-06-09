@@ -10,7 +10,7 @@ def extract_frames(video_path, output_folder, save_as_png=False):
         os.makedirs(output_folder)
 
     # Open the video file
-    cap = cv2.VideoCapture(video_path)
+    cap = cv2.VideoCapture(str(video_path))
 
     frame_count = 0
     while cap.isOpened():

@@ -5,6 +5,8 @@ data/images/
 # data/skel_3d/
 # data/boxes/
 # data/cameras/
+data/depth/
+hrnet_only/
 sam_3d_body/
 
 lib/
