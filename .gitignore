@@ -8,6 +8,10 @@ data/images/
 data/depth/
 hrnet_only/
 sam_3d_body/
+WorldPose_Dataset/
+aitviewer_env/
+da3_env/
+output/
 
 lib/
 fifa/

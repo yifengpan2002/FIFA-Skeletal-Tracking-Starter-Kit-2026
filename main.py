@@ -199,7 +199,7 @@ def process_sequence(
     predictions.fill(np.nan)
     pitch_points = np.loadtxt("data/pitch_points.txt")
 
-    video = cv2.VideoCapture(video_path)
+    video = cv2.VideoCapture(str(video_path))
     camera_tracker = CameraTracker(
         pitch_points=pitch_points,
         fps=50.0,
