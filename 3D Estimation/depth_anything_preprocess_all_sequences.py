@@ -43,7 +43,15 @@ from tqdm import tqdm
 # Default configuration
 # ============================================================
 
-ROOT = Path(__file__).resolve().parent
+def _find_root():
+    for start in (Path(__file__).resolve().parent, Path.cwd()):
+        for d in (start, *start.parents):
+            if (d / "data" / "images").is_dir() or (d / "data" / "cameras").is_dir():
+                return d
+    return Path(__file__).resolve().parent
+
+
+ROOT = _find_root()
 DEFAULT_IMAGES_ROOT = ROOT / "data" / "images"
 DEFAULT_CAMERAS_ROOT = ROOT / "data" / "cameras"      # provides per-frame K
 DEFAULT_OUTPUT_ROOT = ROOT / "outputs"

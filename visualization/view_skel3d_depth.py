@@ -149,6 +149,16 @@ def main():
                          "so the plot matches the printed numbers 1:1; axes labeled X/Y/Z (world)")
     ap.add_argument("--absolute", action="store_true",
                     help="draw at true camera-space positions instead of root-centered side-by-side")
+    ap.add_argument("--elev", type=float, default=None,
+                    help="camera elevation (deg). Pass the same value to two windows to lock the same angle.")
+    ap.add_argument("--azim", type=float, default=None,
+                    help="camera azimuth (deg).")
+    ap.add_argument("--roll", type=float, default=None,
+                    help="camera roll (deg). Requires matplotlib >= 3.6.")
+    ap.add_argument("--xlim", type=float, nargs=2, metavar=("MIN","MAX"), default=None,
+                    help="lock the X axis range (metres). Pass the same to two windows to match framing.")
+    ap.add_argument("--ylim", type=float, nargs=2, metavar=("MIN","MAX"), default=None)
+    ap.add_argument("--zlim", type=float, nargs=2, metavar=("MIN","MAX"), default=None)
     ap.add_argument("--save", default=None, help="save PNG instead of opening a window")
     args = ap.parse_args()
 
@@ -255,11 +265,33 @@ def main():
     else:
         set_equal(ax)
 
+    if args.xlim is not None: ax.set_xlim3d(*args.xlim)
+    if args.ylim is not None: ax.set_ylim3d(*args.ylim)
+    if args.zlim is not None: ax.set_zlim3d(*args.zlim)
+    if any(v is not None for v in (args.elev, args.azim, args.roll)):
+        kw = {}
+        if args.elev is not None: kw["elev"] = args.elev
+        if args.azim is not None: kw["azim"] = args.azim
+        if args.roll is not None: kw["roll"] = args.roll     # matplotlib >= 3.6
+        try:
+            ax.view_init(**kw)
+        except TypeError:
+            kw.pop("roll", None)
+            ax.view_init(**kw)
+            print("[note] matplotlib < 3.6 — --roll ignored.")
+        roll_str = f", roll={getattr(ax, 'roll', 0):.1f}" if hasattr(ax, "roll") else ""
+        print(f"view_init set to elev={ax.elev:.1f}, azim={ax.azim:.1f}{roll_str}")
+
     if args.save:
         fig.savefig(args.save, dpi=120)
         print(f"saved {args.save}")
     else:
         print("Opening interactive 3D window — drag to rotate, scroll to zoom. Close to exit.")
+        xl, yl, zl = ax.get_xlim3d(), ax.get_ylim3d(), ax.get_zlim3d()
+        print(f"axis limits (copy for the other window): "
+              f"--xlim {xl[0]:.2f} {xl[1]:.2f} --ylim {yl[0]:.2f} {yl[1]:.2f} --zlim {zl[0]:.2f} {zl[1]:.2f}")
+        print("tip: rotate to the angle you like, read elevation/azimuth/roll from the bottom-right of the window, "
+              "then re-run both viewers with --elev/--azim/--roll to lock the same view.")
         plt.show()
 
 

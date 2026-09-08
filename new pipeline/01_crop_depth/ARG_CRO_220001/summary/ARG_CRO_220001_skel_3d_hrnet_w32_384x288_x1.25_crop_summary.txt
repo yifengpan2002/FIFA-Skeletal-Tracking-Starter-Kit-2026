@@ -1,0 +1,11 @@
+sequence=ARG_CRO_220001
+input_2d=C:\Users\ivs\Documents\ypan179\FIFA-Skeletal-Tracking-Starter-Kit-2026\data\outputs\ARG_CRO_220001\ARG_CRO_220001_skel_2d_hrnet_w32_384x288_x1.25.npy
+output_npz=C:\Users\ivs\Documents\ypan179\FIFA-Skeletal-Tracking-Starter-Kit-2026\new pipeline\01_crop_depth\ARG_CRO_220001\npz\ARG_CRO_220001_skel_3d_hrnet_w32_384x288_x1.25_crop.npz
+model=depth-anything/DA3METRIC-LARGE
+reduce=median
+anchor=crop
+patch_radius=6
+pad=0.05
+limit_frames=None
+n_crops=21088
+median_within_body_depth_spread_m=8.537949

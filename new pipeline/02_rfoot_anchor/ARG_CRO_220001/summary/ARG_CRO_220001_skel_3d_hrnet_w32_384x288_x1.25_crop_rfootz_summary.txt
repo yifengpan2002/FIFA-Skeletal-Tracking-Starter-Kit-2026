@@ -1,0 +1,12 @@
+sequence=ARG_CRO_220001
+crop_input=C:\Users\ivs\Documents\ypan179\FIFA-Skeletal-Tracking-Starter-Kit-2026\new pipeline\01_crop_depth\ARG_CRO_220001\npz\ARG_CRO_220001_skel_3d_hrnet_w32_384x288_x1.25_crop.npz
+anchor_input=C:\Users\ivs\Documents\ypan179\FIFA-Skeletal-Tracking-Starter-Kit-2026\data\outputs\ARG_CRO_220001\ARG_CRO_220001_skel_3d_hrnet_w32_384x288_x1.25_mean.npz
+output_npz=C:\Users\ivs\Documents\ypan179\FIFA-Skeletal-Tracking-Starter-Kit-2026\new pipeline\02_rfoot_anchor\ARG_CRO_220001\npz\ARG_CRO_220001_skel_3d_hrnet_w32_384x288_x1.25_crop_rfootz.npz
+anchor_joint=Rfoot
+anchor_index=13
+fallback=feet
+written_frame_player_slots=20993
+missing_crop_anchor=1711
+missing_full_anchor=0
+median_crop_depth_spread_before_m=8.511194
+median_crop_depth_spread_after_m=8.511193

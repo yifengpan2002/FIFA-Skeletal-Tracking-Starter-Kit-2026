@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>1</id>
+      <name>D455</name>
+      <size>7</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-08-11 03:18:57.348366+00:00</created>
+      <updated>2026-08-13 03:03:13.771024+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>6</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>1</id>
+          <start>0</start>
+          <stop>6</stop>
+          <url>http://localhost:8080/api/tasks/1/dataset/export/api/jobs/1</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>ivs</username>
+        <email></email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>person</name>
+          <color>#33ddff</color>
+          <type>skeleton</type>
+          <attributes>
+          </attributes>
+          <svg>&lt;line x1="50.0" y1="8.0" x2="40.0" y2="20.0" data-type="edge" data-node-from="1" data-node-to="2"&gt;&lt;/line&gt;&lt;line x1="50.0" y1="8.0" x2="60.0" y2="20.0" data-type="edge" data-node-from="1" data-node-to="3"&gt;&lt;/line&gt;&lt;line x1="40.0" y1="20.0" x2="60.0" y2="20.0" data-type="edge" data-node-from="2" data-node-to="3"&gt;&lt;/line&gt;&lt;line x1="40.0" y1="20.0" x2="35.0" y2="35.0" data-type="edge" data-node-from="2" data-node-to="4"&gt;&lt;/line&gt;&lt;line x1="35.0" y1="35.0" x2="32.0" y2="50.0" data-type="edge" data-node-from="4" data-node-to="6"&gt;&lt;/line&gt;&lt;line x1="60.0" y1="20.0" x2="65.0" y2="35.0" data-type="edge" data-node-from="3" data-node-to="5"&gt;&lt;/line&gt;&lt;line x1="65.0" y1="35.0" x2="68.0" y2="50.0" data-type="edge" data-node-from="5" data-node-to="7"&gt;&lt;/line&gt;&lt;line x1="40.0" y1="20.0" x2="43.0" y2="52.0" data-type="edge" data-node-from="2" data-node-to="8"&gt;&lt;/line&gt;&lt;line x1="60.0" y1="20.0" x2="57.0" y2="52.0" data-type="edge" data-node-from="3" data-node-to="9"&gt;&lt;/line&gt;&lt;line x1="43.0" y1="52.0" x2="57.0" y2="52.0" data-type="edge" data-node-from="8" data-node-to="9"&gt;&lt;/line&gt;&lt;line x1="43.0" y1="52.0" x2="42.0" y2="72.0" data-type="edge" data-node-from="8" data-node-to="10"&gt;&lt;/line&gt;&lt;line x1="42.0" y1="72.0" x2="42.0" y2="90.0" data-type="edge" data-node-from="10" data-node-to="12"&gt;&lt;/line&gt;&lt;line x1="42.0" y1="90.0" x2="42.0" y2="97.0" data-type="edge" data-node-from="12" data-node-to="14"&gt;&lt;/line&gt;&lt;line x1="57.0" y1="52.0" x2="58.0" y2="72.0" data-type="edge" data-node-from="9" data-node-to="11"&gt;&lt;/line&gt;&lt;line x1="58.0" y1="72.0" x2="58.0" y2="90.0" data-type="edge" data-node-from="11" data-node-to="13"&gt;&lt;/line&gt;&lt;line x1="58.0" y1="90.0" x2="58.0" y2="97.0" data-type="edge" data-node-from="13" data-node-to="15"&gt;&lt;/line&gt;&lt;circle r="0.75" cx="50.0" cy="8.0" data-type="element node" data-element-id="1" data-node-id="1" data-label-name="nose"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="40.0" cy="20.0" data-type="element node" data-element-id="2" data-node-id="2" data-label-name="Rshoulder"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="60.0" cy="20.0" data-type="element node" data-element-id="3" data-node-id="3" data-label-name="Lshoulder"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="35.0" cy="35.0" data-type="element node" data-element-id="4" data-node-id="4" data-label-name="Relbow"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="65.0" cy="35.0" data-type="element node" data-element-id="5" data-node-id="5" data-label-name="Lelbow"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="32.0" cy="50.0" data-type="element node" data-element-id="6" data-node-id="6" data-label-name="Rwrist"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="68.0" cy="50.0" data-type="element node" data-element-id="7" data-node-id="7" data-label-name="Lwrist"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="43.0" cy="52.0" data-type="element node" data-element-id="8" data-node-id="8" data-label-name="Rhip"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="57.0" cy="52.0" data-type="element node" data-element-id="9" data-node-id="9" data-label-name="Lhip"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="42.0" cy="72.0" data-type="element node" data-element-id="10" data-node-id="10" data-label-name="Rknee"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="58.0" cy="72.0" data-type="element node" data-element-id="11" data-node-id="11" data-label-name="Lknee"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="42.0" cy="90.0" data-type="element node" data-element-id="12" data-node-id="12" data-label-name="Rankle"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="58.0" cy="90.0" data-type="element node" data-element-id="13" data-node-id="13" data-label-name="Lankle"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="42.0" cy="97.0" data-type="element node" data-element-id="14" data-node-id="14" data-label-name="Rfoot"&gt;&lt;/circle&gt;&lt;circle r="0.75" cx="58.0" cy="97.0" data-type="element node" data-element-id="15" data-node-id="15" data-label-name="Lfoot"&gt;&lt;/circle&gt;</svg>
+        </label>
+        <label>
+          <name>nose</name>
+          <color>#4dc8fc</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Rshoulder</name>
+          <color>#e6c1df</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Lshoulder</name>
+          <color>#098049</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Relbow</name>
+          <color>#229785</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Lelbow</name>
+          <color>#bf30a8</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Rwrist</name>
+          <color>#e7ec7a</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Lwrist</name>
+          <color>#6d2e06</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Rhip</name>
+          <color>#6a1059</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Lhip</name>
+          <color>#b5dd47</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Rknee</name>
+          <color>#07e746</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Lknee</name>
+          <color>#54b620</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Rankle</name>
+          <color>#898978</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Lankle</name>
+          <color>#3b8e3b</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Rfoot</name>
+          <color>#c02e32</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+        <label>
+          <name>Lfoot</name>
+          <color>#aaade1</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+          <parent>person</parent>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-08-13 03:59:26.098912+00:00</dumped>
+  </meta>
+  <image id="0" name="color_00153.png" width="1280" height="720">
+    <skeleton label="person" source="manual" z_order="0">
+      <points label="nose" source="manual" outside="0" occluded="0" points="658.37,305.36">
+      </points>
+      <points label="Rshoulder" source="manual" outside="0" occluded="0" points="648.53,320.36">
+      </points>
+      <points label="Lshoulder" source="manual" outside="0" occluded="0" points="671.34,319.21">
+      </points>
+      <points label="Relbow" source="manual" outside="0" occluded="0" points="644.18,342.48">
+      </points>
+      <points label="Lelbow" source="manual" outside="0" occluded="0" points="675.58,338.70">
+      </points>
+      <points label="Rwrist" source="manual" outside="0" occluded="0" points="641.02,358.63">
+      </points>
+      <points label="Lwrist" source="manual" outside="0" occluded="0" points="674.60,352.34">
+      </points>
+      <points label="Rhip" source="manual" outside="0" occluded="0" points="655.68,354.97">
+      </points>
+      <points label="Lhip" source="manual" outside="0" occluded="0" points="662.87,354.64">
+      </points>
+      <points label="Rknee" source="manual" outside="0" occluded="0" points="650.68,387.35">
+      </points>
+      <points label="Lknee" source="manual" outside="0" occluded="0" points="666.41,390.97">
+      </points>
+      <points label="Rankle" source="manual" outside="0" occluded="0" points="655.07,422.45">
+      </points>
+      <points label="Lankle" source="manual" outside="0" occluded="0" points="668.51,413.50">
+      </points>
+      <points label="Rfoot" source="manual" outside="0" occluded="0" points="649.35,426.64">
+      </points>
+      <points label="Lfoot" source="manual" outside="0" occluded="0" points="668.70,421.88">
+      </points>
+    </skeleton>
+  </image>
+  <image id="1" name="color_00155.png" width="1280" height="720">
+    <skeleton label="person" source="manual" z_order="0">
+      <points label="nose" source="manual" outside="0" occluded="0" points="656.40,302.31">
+      </points>
+      <points label="Rshoulder" source="manual" outside="0" occluded="0" points="645.12,319.64">
+      </points>
+      <points label="Lshoulder" source="manual" outside="0" occluded="0" points="669.18,317.95">
+      </points>
+      <points label="Relbow" source="manual" outside="0" occluded="0" points="641.08,341.18">
+      </points>
+      <points label="Lelbow" source="manual" outside="0" occluded="0" points="680.28,333.44">
+      </points>
+      <points label="Rwrist" source="manual" outside="0" occluded="0" points="637.82,359.33">
+      </points>
+      <points label="Lwrist" source="manual" outside="0" occluded="0" points="674.40,351.54">
+      </points>
+      <points label="Rhip" source="manual" outside="0" occluded="0" points="655.59,352.63">
+      </points>
+      <points label="Lhip" source="manual" outside="0" occluded="0" points="661.77,353.84">
+      </points>
+      <points label="Rknee" source="manual" outside="0" occluded="0" points="647.33,388.86">
+      </points>
+      <points label="Lknee" source="manual" outside="0" occluded="0" points="667.34,389.47">
+      </points>
+      <points label="Rankle" source="manual" outside="0" occluded="0" points="652.75,424.31">
+      </points>
+      <points label="Lankle" source="manual" outside="0" occluded="0" points="666.31,413.15">
+      </points>
+      <points label="Rfoot" source="manual" outside="0" occluded="0" points="647.50,426.64">
+      </points>
+      <points label="Lfoot" source="manual" outside="0" occluded="0" points="668.70,436.64">
+      </points>
+    </skeleton>
+  </image>
+  <image id="2" name="color_00185.png" width="1280" height="720">
+    <skeleton label="person" source="manual" z_order="0">
+      <points label="nose" source="manual" outside="0" occluded="0" points="660.93,278.86">
+      </points>
+      <points label="Rshoulder" source="manual" outside="0" occluded="0" points="643.55,302.91">
+      </points>
+      <points label="Lshoulder" source="manual" outside="0" occluded="0" points="680.64,300.57">
+      </points>
+      <points label="Relbow" source="manual" outside="0" occluded="0" points="637.32,330.66">
+      </points>
+      <points label="Lelbow" source="manual" outside="0" occluded="0" points="684.98,328.18">
+      </points>
+      <points label="Rwrist" source="manual" outside="0" occluded="0" points="628.70,358.02">
+      </points>
+      <points label="Lwrist" source="manual" outside="0" occluded="0" points="682.92,347.67">
+      </points>
+      <points label="Rhip" source="manual" outside="0" occluded="0" points="655.50,350.28">
+      </points>
+      <points label="Lhip" source="manual" outside="0" occluded="0" points="669.21,350.40">
+      </points>
+      <points label="Rknee" source="manual" outside="0" occluded="0" points="647.67,397.57">
+      </points>
+      <points label="Lknee" source="manual" outside="0" occluded="0" points="671.31,402.01">
+      </points>
+      <points label="Rankle" source="manual" outside="0" occluded="0" points="649.21,447.90">
+      </points>
+      <points label="Lankle" source="manual" outside="0" occluded="0" points="666.85,443.16">
+      </points>
+      <points label="Rfoot" source="manual" outside="0" occluded="0" points="640.15,451.78">
+      </points>
+      <points label="Lfoot" source="manual" outside="0" occluded="0" points="668.70,451.40">
+      </points>
+    </skeleton>
+  </image>
+  <image id="3" name="color_00202.png" width="1280" height="720">
+    <skeleton label="person" source="manual" z_order="0">
+      <points label="nose" source="manual" outside="0" occluded="0" points="661.17,252.95">
+      </points>
+      <points label="Rshoulder" source="manual" outside="0" occluded="0" points="637.79,283.48">
+      </points>
+      <points label="Lshoulder" source="manual" outside="0" occluded="0" points="686.64,279.45">
+      </points>
+      <points label="Relbow" source="manual" outside="0" occluded="0" points="628.69,331.86">
+      </points>
+      <points label="Lelbow" source="manual" outside="0" occluded="0" points="692.18,322.66">
+      </points>
+      <points label="Rwrist" source="manual" outside="0" occluded="0" points="619.58,359.46">
+      </points>
+      <points label="Lwrist" source="manual" outside="0" occluded="0" points="694.19,350.79">
+      </points>
+      <points label="Rhip" source="manual" outside="0" occluded="0" points="652.62,349.32">
+      </points>
+      <points label="Lhip" source="manual" outside="0" occluded="0" points="666.33,348.72">
+      </points>
+      <points label="Rknee" source="manual" outside="0" occluded="0" points="640.23,405.48">
+      </points>
+      <points label="Lknee" source="manual" outside="0" occluded="0" points="672.27,411.37">
+      </points>
+      <points label="Rankle" source="manual" outside="0" occluded="0" points="644.65,462.05">
+      </points>
+      <points label="Lankle" source="manual" outside="0" occluded="0" points="661.09,464.04">
+      </points>
+      <points label="Rfoot" source="manual" outside="0" occluded="0" points="635.83,480.33">
+      </points>
+      <points label="Lfoot" source="manual" outside="0" occluded="0" points="667.74,479.24">
+      </points>
+    </skeleton>
+  </image>
+  <image id="4" name="color_00209.png" width="1280" height="720">
+    <skeleton label="person" source="manual" z_order="0">
+      <points label="nose" source="manual" outside="0" occluded="0" points="645.86,237.82">
+      </points>
+      <points label="Rshoulder" source="manual" outside="0" occluded="0" points="624.76,277.53">
+      </points>
+      <points label="Lshoulder" source="manual" outside="0" occluded="0" points="676.11,271.11">
+      </points>
+      <points label="Relbow" source="manual" outside="0" occluded="0" points="616.90,324.14">
+      </points>
+      <points label="Lelbow" source="manual" outside="0" occluded="0" points="685.83,311.80">
+      </points>
+      <points label="Rwrist" source="manual" outside="0" occluded="0" points="609.90,360.74">
+      </points>
+      <points label="Lwrist" source="manual" outside="0" occluded="0" points="691.43,354.12">
+      </points>
+      <points label="Rhip" source="manual" outside="0" occluded="0" points="642.16,343.10">
+      </points>
+      <points label="Lhip" source="manual" outside="0" occluded="0" points="658.10,340.31">
+      </points>
+      <points label="Rknee" source="manual" outside="0" occluded="0" points="634.36,414.73">
+      </points>
+      <points label="Lknee" source="manual" outside="0" occluded="0" points="670.06,423.99">
+      </points>
+      <points label="Rankle" source="manual" outside="0" occluded="0" points="643.50,485.08">
+      </points>
+      <points label="Lankle" source="manual" outside="0" occluded="0" points="669.41,456.66">
+      </points>
+      <points label="Rfoot" source="manual" outside="0" occluded="0" points="633.41,497.17">
+      </points>
+      <points label="Lfoot" source="manual" outside="0" occluded="0" points="671.96,479.23">
+      </points>
+    </skeleton>
+  </image>
+  <image id="5" name="color_00238.png" width="1280" height="720">
+    <skeleton label="person" source="manual" z_order="0">
+      <points label="nose" source="manual" outside="0" occluded="0" points="662.48,99.44">
+      </points>
+      <points label="Rshoulder" source="manual" outside="0" occluded="0" points="606.63,173.38">
+      </points>
+      <points label="Lshoulder" source="manual" outside="0" occluded="0" points="719.13,172.10">
+      </points>
+      <points label="Relbow" source="manual" outside="0" occluded="0" points="587.63,285.75">
+      </points>
+      <points label="Lelbow" source="manual" outside="0" occluded="0" points="738.05,274.19">
+      </points>
+      <points label="Rwrist" source="manual" outside="0" occluded="0" points="566.51,348.08">
+      </points>
+      <points label="Lwrist" source="manual" outside="0" occluded="0" points="752.49,347.19">
+      </points>
+      <points label="Rhip" source="manual" outside="0" occluded="0" points="641.88,322.86">
+      </points>
+      <points label="Lhip" source="manual" outside="0" occluded="0" points="677.26,320.36">
+      </points>
+      <points label="Rknee" source="manual" outside="0" occluded="0" points="616.06,487.54">
+      </points>
+      <points label="Lknee" source="manual" outside="0" occluded="0" points="695.33,492.16">
+      </points>
+      <points label="Rankle" source="manual" outside="0" occluded="0" points="632.26,541.78">
+      </points>
+      <points label="Lankle" source="manual" outside="0" occluded="0" points="673.96,619.07">
+      </points>
+      <points label="Rfoot" source="manual" outside="0" occluded="0" points="614.92,598.29">
+      </points>
+      <points label="Lfoot" source="manual" outside="0" occluded="0" points="683.00,655.70">
+      </points>
+    </skeleton>
+  </image>
+  <image id="6" name="color_00240.png" width="1280" height="720">
+    <skeleton label="person" source="manual" z_order="0">
+      <points label="nose" source="manual" outside="0" occluded="0" points="661.07,84.03">
+      </points>
+      <points label="Rshoulder" source="manual" outside="0" occluded="0" points="602.39,169.23">
+      </points>
+      <points label="Lshoulder" source="manual" outside="0" occluded="0" points="724.71,158.64">
+      </points>
+      <points label="Relbow" source="manual" outside="0" occluded="0" points="580.70,281.52">
+      </points>
+      <points label="Lelbow" source="manual" outside="0" occluded="0" points="750.44,246.96">
+      </points>
+      <points label="Rwrist" source="manual" outside="0" occluded="0" points="559.93,351.70">
+      </points>
+      <points label="Lwrist" source="manual" outside="0" occluded="0" points="756.06,306.42">
+      </points>
+      <points label="Rhip" source="manual" outside="0" occluded="0" points="644.96,313.43">
+      </points>
+      <points label="Lhip" source="manual" outside="0" occluded="0" points="683.55,308.80">
+      </points>
+      <points label="Rknee" source="manual" outside="0" occluded="0" points="618.30,482.51">
+      </points>
+      <points label="Lknee" source="manual" outside="0" occluded="0" points="700.14,487.26">
+      </points>
+      <points label="Rankle" source="manual" outside="0" occluded="0" points="621.62,619.70">
+      </points>
+      <points label="Lankle" source="manual" outside="0" occluded="0" points="678.08,617.56">
+      </points>
+      <points label="Rfoot" source="manual" outside="0" occluded="0" points="595.46,680.81">
+      </points>
+      <points label="Lfoot" source="manual" outside="0" occluded="0" points="681.22,655.17">
+      </points>
+    </skeleton>
+  </image>
+</annotations>
